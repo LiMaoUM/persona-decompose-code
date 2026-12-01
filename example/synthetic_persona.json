@@ -1,0 +1,258 @@
+{
+  "profile": {
+    "personality_big5": {
+      "openness": {
+        "approx_level": "medium",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for openness]"
+      },
+      "conscientiousness": {
+        "approx_level": "medium",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for conscientiousness]"
+      },
+      "extraversion": {
+        "approx_level": "medium",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for extraversion]"
+      },
+      "agreeableness": {
+        "approx_level": "medium",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for agreeableness]"
+      },
+      "neuroticism": {
+        "approx_level": "medium",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for neuroticism]"
+      }
+    },
+    "primal_world_beliefs": {
+      "good_vs_bad": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for good vs bad]"
+      },
+      "safe_vs_dangerous": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for safe vs dangerous]"
+      },
+      "enticing_vs_dull": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for enticing vs dull]"
+      },
+      "alive_vs_mechanistic": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for alive vs mechanistic]"
+      },
+      "pleasurable_vs_miserable": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for pleasurable vs miserable]"
+      },
+      "regenerative_vs_degenerative": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for regenerative vs degenerative]"
+      },
+      "progressing_vs_declining": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for progressing vs declining]"
+      },
+      "harmless_vs_threatening": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for harmless vs threatening]"
+      },
+      "cooperative_vs_competitive": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for cooperative vs competitive]"
+      },
+      "stable_vs_fragile": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for stable vs fragile]"
+      },
+      "just_vs_unjust": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for just vs unjust]"
+      },
+      "interesting_vs_boring": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for interesting vs boring]"
+      },
+      "beautiful_vs_ugly": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for beautiful vs ugly]"
+      },
+      "abundant_vs_barren": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for abundant vs barren]"
+      },
+      "worth_exploring_vs_not_worth_exploring": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for worth exploring vs not worth exploring]"
+      },
+      "meaningful_vs_meaningless": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for meaningful vs meaningless]"
+      },
+      "improvable_vs_too_hard_to_improve": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for improvable vs too hard to improve]"
+      },
+      "funny_vs_not_funny": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for funny vs not funny]"
+      },
+      "intentional_vs_unintentional": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for intentional vs unintentional]"
+      },
+      "needs_me_vs_doesnt_need_me": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for needs me vs doesnt need me]"
+      },
+      "interactive_vs_indifferent": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for interactive vs indifferent]"
+      },
+      "interconnected_vs_separable": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for interconnected vs separable]"
+      },
+      "changing_vs_static": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for changing vs static]"
+      },
+      "hierarchical_vs_nonhierarchical": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for hierarchical vs nonhierarchical]"
+      },
+      "understandable_vs_too_hard_to_understand": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for understandable vs too hard to understand]"
+      },
+      "acceptable_vs_unacceptable": {
+        "value": "balanced",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for acceptable vs unacceptable]"
+      }
+    },
+    "values_and_identities": {
+      "salient_identities": [
+        {
+          "identity": "[synthetic identity for salient identities]",
+          "confidence": "medium",
+          "rationale": "[synthetic rationale for salient identities]"
+        }
+      ],
+      "core_values": [
+        {
+          "value_label": "[synthetic value label for core values]",
+          "confidence": "medium",
+          "rationale": "[synthetic rationale for core values]"
+        }
+      ]
+    },
+    "life_experiences": {
+      "education_and_work": [
+        {
+          "summary": "[synthetic summary for education and work]",
+          "confidence": "medium",
+          "rationale": "[synthetic rationale for education and work]"
+        }
+      ],
+      "family_and_relationships": [
+        {
+          "summary": "[synthetic summary for family and relationships]",
+          "confidence": "medium",
+          "rationale": "[synthetic rationale for family and relationships]"
+        }
+      ],
+      "turning_points_or_themes": [
+        {
+          "summary": "[synthetic summary for turning points or themes]",
+          "confidence": "medium",
+          "rationale": "[synthetic rationale for turning points or themes]"
+        }
+      ]
+    },
+    "opinions_and_beliefs": {
+      "politics_and_society": [
+        {
+          "topic": "[synthetic topic for politics and society]",
+          "stance_summary": "[synthetic stance summary for politics and society]",
+          "confidence": "medium",
+          "rationale": "[synthetic rationale for politics and society]"
+        }
+      ],
+      "work_and_career": [
+        {
+          "topic": "[synthetic topic for work and career]",
+          "stance_summary": "[synthetic stance summary for work and career]",
+          "confidence": "medium",
+          "rationale": "[synthetic rationale for work and career]"
+        }
+      ],
+      "technology_and_social_media": [
+        {
+          "topic": "[synthetic topic for technology and social media]",
+          "stance_summary": "[synthetic stance summary for technology and social media]",
+          "confidence": "medium",
+          "rationale": "[synthetic rationale for technology and social media]"
+        }
+      ],
+      "other_recurrent_themes": [
+        {
+          "topic": "[synthetic topic for other recurrent themes]",
+          "stance_summary": "[synthetic stance summary for other recurrent themes]",
+          "confidence": "medium",
+          "rationale": "[synthetic rationale for other recurrent themes]"
+        }
+      ]
+    },
+    "interaction_style": {
+      "tone": {
+        "value": "[synthetic value for tone]",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for tone]"
+      },
+      "conflict_style": {
+        "value": "[synthetic value for conflict style]",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for conflict style]"
+      },
+      "information_orientation": {
+        "value": "casually_informed",
+        "confidence": "medium",
+        "rationale": "[synthetic rationale for information orientation]"
+      }
+    },
+    "meta": {
+      "overall_uncertainty_comment": "[synthetic overall uncertainty comment for meta]",
+      "notable_absences": "[synthetic notable absences for meta]"
+    }
+  },
+  "narrative": "[synthetic narrative: three short paragraphs in the third person describing personality, values, life experiences, recurring opinions and interaction style, written by the persona model from the person's posts]"
+}

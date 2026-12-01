@@ -1,0 +1,6 @@
+target,var,n,behavioral_acc,auc_decod_predicts_correct,logit_beta,acc_low_tercile,acc_high_tercile,tercile_gap
+ideology,ppp10012,644,0.326,0.615,1.244,0.228,0.447,0.219
+vote_choice,candidate2020,713,0.64,0.742,2.469,0.416,0.866,0.45
+turnout,vote2020,835,0.8,0.727,2.003,0.642,0.925,0.283
+health_good,pph10001,884,0.4,0.526,0.419,0.369,0.424,0.054
+pol_interest,ppp10035,895,0.396,0.625,1.419,0.294,0.528,0.234

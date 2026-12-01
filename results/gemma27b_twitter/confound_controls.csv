@@ -1,0 +1,8 @@
+target,n,ba_length_only,ba_representation,ba_length_residualized,drop_after_residualizing,corr_length_target
+ideology_lib_cons,644,0.576,0.725,0.713,0.011,0.12
+voted_2020,835,0.544,0.596,0.605,-0.009,0.033
+biden_vs_trump,713,0.555,0.696,0.683,0.013,0.104
+health_good,895,0.475,0.53,0.543,-0.013,0.012
+pol_interest_hi,895,0.512,0.634,0.63,0.004,0.042
+region,895,0.233,0.26,0.257,0.003,0.007
+income_hi,895,0.544,0.688,0.675,0.013,0.102

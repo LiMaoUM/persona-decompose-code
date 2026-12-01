@@ -1,0 +1,4 @@
+set,n_rows,behav_acc,auc,ci_lo,ci_hi
+unstated,339.0,0.186,0.7493,0.67,0.817
+stated,1018.0,0.592,0.6198,0.583,0.655
+logit_decod_given_stated,,,1.646,1.2308971207705466,2.0666446069935622

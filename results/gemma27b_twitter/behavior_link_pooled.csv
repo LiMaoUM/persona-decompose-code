@@ -1,0 +1,2 @@
+set,auc,ci_lo,ci_hi,n_rows,n_users,clustering
+political_pooled,0.6577,0.6283,0.6872,1357,824,respondent_bootstrap

@@ -1,0 +1,6 @@
+target,n,n_classes,text_bal_acc,text_acc,majority_acc,chance_bal_acc
+gender,895,2,0.8,0.807,0.612,0.5
+age_tercile,895,3,0.562,0.577,0.409,0.333
+income_hi,895,2,0.715,0.715,0.641,0.5
+race_white,895,2,0.643,0.666,0.656,0.5
+region,895,4,0.295,0.303,0.384,0.25
