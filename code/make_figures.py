@@ -22,19 +22,21 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 MM = 1 / 25.4  # mm -> inches
-SINGLE, DOUBLE = 89 * MM, 183 * MM
+# Figure widths chosen so that, after the tight bounding box and LaTeX scaling to
+# the column (3.3 in) or text width (7 in), every text prints at about 9 pt (AAAI kit).
+SINGLE, DOUBLE = 3.5, 8.1
 
 # Nature-like rcParams
 plt.rcParams.update({
     "pdf.fonttype": 42, "ps.fonttype": 42,  # embed TrueType, never Type 3 (AAAI forbids Type 3)
     "font.family": "sans-serif",
     "font.sans-serif": ["Arial", "Helvetica", "DejaVu Sans"],
-    "font.size": 7,
-    "axes.labelsize": 7,
-    "axes.titlesize": 7,
-    "xtick.labelsize": 6,
-    "ytick.labelsize": 6,
-    "legend.fontsize": 6,
+    "font.size": 9,
+    "axes.labelsize": 9,
+    "axes.titlesize": 9,
+    "xtick.labelsize": 9,
+    "ytick.labelsize": 9,
+    "legend.fontsize": 9,
     "axes.linewidth": 0.6,
     "xtick.major.width": 0.6,
     "ytick.major.width": 0.6,
@@ -60,7 +62,7 @@ NICE = {"ideology": "ideology", "vote_choice": "vote\nchoice", "turnout": "turno
 
 
 def panel_label(ax, letter):
-    ax.text(-0.06, 1.04, letter, transform=ax.transAxes, fontsize=8,
+    ax.text(-0.06, 1.04, letter, transform=ax.transAxes, fontsize=10,
             fontweight="bold", va="bottom", ha="right")
 
 
@@ -93,7 +95,7 @@ def main():
     items = [t for t in ["ideology", "vote_choice", "turnout", "health_good",
                          "pol_interest", "gender", "age_tercile", "region",
                          "income_hi", "race_white"] if t in bl.target.unique()]
-    fig, ax = plt.subplots(figsize=(DOUBLE, 65 * MM))
+    fig, ax = plt.subplots(figsize=(DOUBLE, 2.55))
     w = 0.8 / len(conds)
     for i, c in enumerate(conds):
         sub = bl[bl.condition == c].set_index("target").reindex(items)
@@ -109,15 +111,15 @@ def main():
     ymax = bl.hi.max() * 1.18
     ax.set_ylim(min(0, bl.lo.min() * 1.2), ymax)
     ax.axvline(4.5, c="0.6", lw=0.5)
-    ax.text(2.0, ymax * 0.92, "survey attitudes", ha="center", fontsize=6.5, style="italic")
-    ax.text(7.0, ymax * 0.92, "demographics", ha="center", fontsize=6.5, style="italic")
+    ax.text(2.0, ymax * 0.92, "survey attitudes", ha="center", fontsize=9, style="italic")
+    ax.text(7.0, ymax * 0.92, "demographics", ha="center", fontsize=9, style="italic")
     ax.legend(ncol=len(conds), loc="upper center", bbox_to_anchor=(0.5, 1.12),
               columnspacing=1.2, handlelength=1.2)
     save(fig, out, "fig1_complementary")
 
     # ---- Fig 2: layer curves ----
     panels = [t for t in ["ideology", "vote_choice", "region"] if t in long.target.unique()]
-    fig, axes = plt.subplots(1, len(panels), figsize=(DOUBLE, 52 * MM), sharey=True)
+    fig, axes = plt.subplots(1, len(panels), figsize=(DOUBLE, 2.2), sharey=True)
     for k, (ax, t) in enumerate(zip(axes, panels)):
         for c in conds:
             s = long[(long.target == t) & (long.condition == c)].sort_values("layer")
@@ -128,7 +130,7 @@ def main():
         ax.set_xlabel("layer")
         panel_label(ax, "abc"[k])
     axes[0].set_ylabel("balanced accuracy")
-    axes[-1].legend(loc="lower right", handlelength=1.2)
+    axes[0].legend(loc="lower right", handlelength=1.2, ncol=2, columnspacing=0.8)
     save(fig, out, "fig2_layers")
 
     # ---- Fig 3: leakage ----
@@ -137,14 +139,14 @@ def main():
     if {"D", "P"} <= set(conds):
         d = bl[bl.condition == "D"].set_index("target").reindex(demo)
         p = bl[bl.condition == "P"].set_index("target").reindex(demo)
-        fig, ax = plt.subplots(figsize=(SINGLE, 60 * MM))
+        fig, ax = plt.subplots(figsize=(SINGLE, 2.45))
         x = np.arange(len(demo))
         ax.bar(x - 0.2, d.lift, 0.4, label="stated (D)", color=COLORS["D"], linewidth=0)
         ax.bar(x + 0.2, p.lift, 0.4, label="persona (P)", color=COLORS["P"], linewidth=0,
                yerr=np.vstack([p.lift - p.lo, p.hi - p.lift]),
                error_kw={"lw": 0.5, "capsize": 1.2, "capthick": 0.5})
         ax.axhline(0.0, ls=(0, (2, 2)), c="black", lw=0.5)
-        ax.set_xticks(x); ax.set_xticklabels([NICE[t] for t in demo], rotation=20, ha="right")
+        ax.set_xticks(x); ax.set_xticklabels([NICE[t] for t in demo])
         ax.set_ylabel("balanced accuracy above chance")
         ax.set_ylim(min(0, p.lo.min() * 1.2), max(d.lift.max(), p.hi.max()) * 1.12)
         ax.legend(ncol=2, loc="lower center", bbox_to_anchor=(0.5, 1.0),

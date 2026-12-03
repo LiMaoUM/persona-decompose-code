@@ -26,15 +26,15 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 MM = 1 / 25.4
-WIDTH = 120 * MM
+WIDTH = 3.45  # AAAI column width (3.3 in), slightly narrower; text stays >= 9 pt
 
 plt.rcParams.update({
     "pdf.fonttype": 42, "ps.fonttype": 42,  # embed TrueType, never Type 3 (AAAI forbids Type 3)
     "font.family": "sans-serif",
     "font.sans-serif": ["Arial", "Helvetica", "DejaVu Sans"],
-    "font.size": 7, "axes.labelsize": 7, "axes.titlesize": 7.5,
-    "legend.fontsize": 6.5, "axes.linewidth": 0.6,
-    "xtick.labelsize": 6, "ytick.labelsize": 6,
+    "font.size": 9, "axes.labelsize": 9, "axes.titlesize": 9,
+    "legend.fontsize": 9, "axes.linewidth": 0.6,
+    "xtick.labelsize": 9, "ytick.labelsize": 9,
     "axes.spines.top": False, "axes.spines.right": False,
     "figure.dpi": 150, "savefig.dpi": 400,
     "savefig.bbox": "tight", "savefig.pad_inches": 0.02,
@@ -108,9 +108,9 @@ def main():
 
     rows = [("ideology", yid, IDEOLOGY[1]), (args.demo, yde, dnames)]
     fig, axes = plt.subplots(2, len(args.conditions),
-                             figsize=(WIDTH, WIDTH * 2 / len(args.conditions) * 0.98),
+                             figsize=(WIDTH, WIDTH * 1.08),
                              squeeze=False)
-    cond_name = {"D": "Demographic conditioning", "P": "Persona conditioning"}
+    cond_name = {"D": "Demographics (D)", "P": "Persona (P)"}
     lim = 3.2
     for r, (rname, yv, names) in enumerate(rows):
         for k, c in enumerate(args.conditions):
@@ -125,16 +125,14 @@ def main():
             ax.set_xlim(-lim, lim); ax.set_ylim(-lim, lim)
             ax.set_xticks([]); ax.set_yticks([])
             if r == 0:
-                ax.set_title(cond_name.get(c, c), pad=14)
-            ax.legend(loc="upper right", markerscale=1.6, handletextpad=0.2,
-                      borderpad=0.25, labelspacing=0.2, title=f"colored by {rname}",
-                      title_fontsize=6)
+                ax.set_title(cond_name.get(c, c), pad=4)
+            if k == 0:  # one legend per row, in its left panel
+                ax.legend(loc="upper left", markerscale=1.8, handletextpad=0.1,
+                          borderpad=0.1, labelspacing=0.15, handlelength=0.8,
+                          frameon=False)
     # shared axes across all panels: label once at the figure level
-    fig.supxlabel("ideology decoding axis", fontsize=7.5)
-    fig.supylabel(f"{args.demo} decoding axis", fontsize=7.5)
-    fig.suptitle(f"Respondents placed on the ideology axis (x) and {args.demo} axis (y)\n"
-                 "out-of-fold linear decoding directions per condition",
-                 y=1.04, fontsize=8)
+    fig.supxlabel("ideology decoding axis", fontsize=9)
+    fig.supylabel(f"{args.demo} decoding axis", fontsize=9)
     fig.tight_layout()
     for ext in ("pdf", "png"):
         fig.savefig(out / f"fig4_concept_axes_{args.demo}.{ext}")
