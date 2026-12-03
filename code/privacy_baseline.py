@@ -1,7 +1,7 @@
-"""Privacy control (review MAJOR): text-only attribute-inference baseline.
+"""Privacy control: text-only attribute-inference baseline.
 
-The reviewer asks whether the persona REPRESENTATION adds privacy risk beyond what a
-trivial classifier on the persona TEXT already extracts. We train a TF-IDF + logistic
+Question: does the persona REPRESENTATION add privacy risk beyond what a simple
+classifier on the persona TEXT already extracts? We train a TF-IDF + logistic
 classifier on the persona text to infer each demographic attribute and compare its
 balanced accuracy to the representation probe. We also report absolute accuracy (not
 just lift) and a no-information majority baseline.

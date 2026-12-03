@@ -1,7 +1,7 @@
 """Task 5: confound controls for the political-attitude decoding result.
 
-Reviewer worry: persona representations decode ideology/vote only because persona
-prompts are longer / richer text, not because they encode attitudes.
+Question: do persona representations decode ideology and vote choice only because
+persona prompts are longer?
 
 Controls:
   (1) Length-only probe. Decode each target from persona PROMPT TOKEN LENGTH alone

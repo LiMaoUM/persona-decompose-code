@@ -1,4 +1,4 @@
-"""Camera-ready appendix (promised to reviewer tnd3): per-layer P, D and DP balanced
+"""Appendix C: per-layer P, D and DP balanced
 accuracy with 95% respondent-bootstrap CIs, and the P-D contrast with its CI, for ideology
 and vote choice, using the same leakage-free probe as the reported contrasts
 (StandardScaler + PCA + logistic fit inside each fold), at all 16 probed layers.

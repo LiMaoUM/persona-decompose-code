@@ -1,4 +1,4 @@
-"""AAAI 2027 rebuttal analyses (reviewers gAEv W2, sSWD W4/F4, BpxV W1/W2/W3/F1/F2).
+"""Text and tabular baselines for the probes (Results and Appendix I).
 
 (A) Text-only baseline: TF-IDF + balanced logistic regression on the persona text
     (profile JSON + narrative, the same text the P prompt carries) for the five survey
@@ -12,13 +12,12 @@
 (E) Behavioral link controlled for stated leaning: pooled political AUC within the stated
     and unstated subgroups, a stratified AUC, and a logistic model correct ~ decod + stated.
 
-    cd <SPIRIT>
-    uv run python rebuttal_baselines.py \
-        --persona-dir experiments/<persona run> \
-        --gold data/ipsos_survey_data/ipsos_dataV2.csv \
-        --probe e2_results/gemma27b_twitter_std/probe \
-        --flag e2_results/gemma27b_twitter_std/stated_leaning.csv \
-        --out e2_results/gemma27b_twitter_std/rebuttal
+    uv run python code/text_tabular_baselines.py \
+        --persona-dir <persona dir> \
+        --gold <survey csv> \
+        --probe <probe_pipeline output dir> \
+        --flag <leaning-mention flags csv from make_ablated_personas.py> \
+        --out <output dir>
 """
 import argparse, glob, json, re
 from pathlib import Path

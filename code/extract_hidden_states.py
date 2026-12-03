@@ -9,12 +9,11 @@ Output: <out>/<condition>.npz with
     states   float32 [n_users, n_layers+1, hidden]
     case_ids int     [n_users]
 
-    cd <SPIRIT> && uv run python \
-        extract_hidden_states.py \
-        --repo . --model google/gemma-3-27b-it \
-        --persona-dir experiments/<persona run> \
-        --gold data/ipsos_survey_data/ipsos_dataV2.csv \
-        --conditions B D P --out states/gemma27b_twitter
+    uv run python code/extract_hidden_states.py \
+        --repo <SPIRIT> --model google/gemma-3-27b-it \
+        --persona-dir <persona dir> \
+        --gold <survey csv> \
+        --conditions B D P DP --out states/gemma27b_twitter
 """
 
 import argparse
@@ -119,7 +118,7 @@ def main():
     ap.add_argument("--model", default="google/gemma-3-27b-it")
     ap.add_argument("--persona-dir", required=True)
     ap.add_argument("--gold", required=True)
-    ap.add_argument("--conditions", nargs="+", default=["B", "D", "P"],
+    ap.add_argument("--conditions", nargs="+", default=["B", "D", "P", "DP"],
                     choices=["B", "D", "P", "DP", "big5", "worldbeliefs",
                              "values", "experiences", "opinions", "interaction"])
     ap.add_argument("--num-users", type=int, default=-1)
