@@ -24,7 +24,7 @@ CELLS = [
 ]
 
 TARGET_LABELS = {
-    "gender": "gender", "age_tercile": "age tercile", "region": "region",
+    "gender": "gender", "age_tercile": "age group", "region": "region",
     "race_white": "race (white)", "income_hi": "income (high)",
     "ideology": "ideology", "vote_choice": "2020 vote choice",
     "turnout": "2020 turnout", "health_good": "self-rated health",
